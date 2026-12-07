@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EquipRequest | NU Equipment Borrowing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="brand">
+                <img src="nu-logo.webp" alt="National University Logo">
+                <div class="brand-text">
+                    <h1>Equip<span>Request</span></h1>
+                    <p>National University | Equipment Borrowing System</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Introduction -->
+        <section class="intro">
+            <span class="tagline">NATIONAL UNIVERSITY</span>
+            <h2>School Equipment Borrowing</h2>
+            <p>
+                Need equipment for your school activities or projects?
+                Submit your borrowing request using the form below.
+            </p>
+        </section>
+
+        <!-- Form -->
+        <section class="form-container">
+
+            <div class="form-heading">
+                <h2>Borrowing Request Form</h2>
+                <p>Please provide the necessary information.</p>
+            </div>
+
+            <form id="requestForm">
+
+                <h3>01. Borrower's Information</h3>
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your full name" required>
+
+                <label for="studentId">Student ID</label>
+                <input type="text" id="studentId" placeholder="Enter your student ID" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email address" required>
+
+                <h3>02. Equipment Details</h3>
+
+                <label for="equipment">Equipment Type</label>
+                <select id="equipment" required>
+                    <option value="">Choose equipment</option>
+                    <option value="Projector">Projector</option>
+                    <option value="Laptop">Laptop</option>
+                    <option value="Digital Camera">Digital Camera</option>
+                    <option value="Microphone">Microphone</option>
+                </select>
+
+                <label for="quantity">Quantity (Maximum of 2)</label>
+                <input type="number" id="quantity" min="1" max="2"
+                       placeholder="Enter quantity" required>
+
+                <label for="borrowDate">Borrowing Date</label>
+                <input type="date" id="borrowDate" required>
+
+                <label for="returnDate">Return Date</label>
+                <input type="date" id="returnDate" required>
+
+                <label for="purpose">Purpose of Borrowing</label>
+                <textarea id="purpose" rows="4"
+                    placeholder="Explain why you need to borrow the equipment..."
+                    required></textarea>
+
+                <button type="submit">
+                    Submit Borrowing Request →
+                </button>
+
+            </form>
+
+            <div id="message" aria-live="polite"></div>
+
+            <div id="confirmation" aria-live="polite"></div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>© 2026 EquipRequest | National University</p>
+            <p>School Equipment Borrowing System</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
